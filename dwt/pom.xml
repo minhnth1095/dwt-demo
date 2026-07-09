@@ -11,6 +11,7 @@
     <groupId>com.fpts.fitint</groupId>
     <artifactId>dwt</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
     <name>dwt</name>
     <description>dwt</description>
     <url/>
@@ -20,6 +21,11 @@
     <developers>
         <developer/>
     </developers>
+    <modules>
+        <module>app</module>
+        <module>commondb</module>
+        <module>consumer</module>
+    </modules>
     <scm>
         <connection/>
         <developerConnection/>
